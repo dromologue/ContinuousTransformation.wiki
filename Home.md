@@ -1,1 +1,7 @@
-Welcome to the BeingContinuous wiki!
+This wiki provides the ConceptualFoundations and a FacilitationGuide for running a TransformationWorkshop using Tools&Models - IOTAModel, ROARModel, CrucibleProcess and ELSAModel. 
+
+1. ConceptualFoundations
+2. Tools&Models
+3. FacilitationGuide 
+
+The content here is licensed under Creative Commons. Please read HowToContribute before making any changes. 
