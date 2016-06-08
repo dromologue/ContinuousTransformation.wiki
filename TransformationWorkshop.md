@@ -16,8 +16,9 @@ The output of the workshop is:
 + A sprint plan for the next 2 week sprint. 
 + A clear shot term strategy for the use of available technology and tool, operation in terms of existing organisational processes (which may include ignoring them) and allocation of resources from across the organisation. 
 
-Conditions for Success are:
+Conditions for Optimum Success are:
 + Full stack representation. This means that 'business' or product owners, infrastructure and operations staff, developers, architects, security and compliance experts should all be present for at least the first 3 days. 
-
++ Executive mandate to allocate resources across organisational boundaries and suspend certain processes as required.
++ Off-site location ensures attendees do not get pulled into other meetings while at the workshop. 
 
 A [Facilitation Guide](https://github.com/dromologue/ContinuousTransformation/wiki/FacilitationGuide) shows the allocation of topics and exercises over the 5 days. 
