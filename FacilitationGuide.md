@@ -6,6 +6,9 @@ topics from [Describing the Business Today](https://github.com/dromologue/Contin
 ## Afternoon: Talking
 Topics from [Deciding What to do about it](https://github.com/dromologue/ContinuousTransformation/wiki/Deciding-What-to-do)
 
+Since Day 1 is mostly talking, it is important to break it up with small group discussions on the topics every hour or so. 
+There are also EnergyExercises that may be used. 
+
 A Facilitated Discussion
 If projects have not already been chosen prior to the workshop, a discussion is facilitated on choosing a project where we can test these ideas.
 
@@ -29,7 +32,7 @@ Topics from [Designing Products and Teams](https://github.com/dromologue/Continu
 
 ## Afternoon: Doing
 + Crucible continued
-
++ A final presentation to executive sponsors using the IOTA model as a basis and being specific about needs that require executive support to fulfil. 
 
 
 
