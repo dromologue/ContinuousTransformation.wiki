@@ -1,8 +1,10 @@
 # Day 1
 
-Morning: topics from [Describing the Business Today](https://github.com/dromologue/ContinuousTransformation/wiki/Describing-the-Business-Today)
+## Morning: 
+topics from [Describing the Business Today](https://github.com/dromologue/ContinuousTransformation/wiki/Describing-the-Business-Today)
 
-Afternoon: topics from [Deciding What to do about it](https://github.com/dromologue/ContinuousTransformation/wiki/Deciding-What-to-do)
+## Afternoon: 
+Topics from [Deciding What to do about it](https://github.com/dromologue/ContinuousTransformation/wiki/Deciding-What-to-do)
 
 A Facilitated Discussion
 If projects have not already been chosen prior to the workshop, a discussion is facilitated on choosing a project where we can test these ideas.
@@ -11,8 +13,9 @@ If projects have not already been chosen prior to the workshop, a discussion is 
 
 # Day 2
 
-Morning: Topics from [Designing Products and Teams](https://github.com/dromologue/ContinuousTransformation/wiki/Designing-Teams-and-Products)
-Afternoon: Exercises
+## Morning: 
+Topics from [Designing Products and Teams](https://github.com/dromologue/ContinuousTransformation/wiki/Designing-Teams-and-Products)
+## Afternoon: Exercises
 + An initial exercise using IOTA to define a 3 month vision for the product. This may include a number of iterations until everyone is clear on the components of the IOTA model.
 + [The Crucible](https://github.com/dromologue/ContinuousTransformation/wiki/CrucibleProcess). This process runs for the rest of the day.
 
