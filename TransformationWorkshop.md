@@ -1,6 +1,8 @@
 The Transformation Workshop is the central component in the Continuous Transformation method. 
 
 The Transformation Workshop is run over 5 days, although the attendees are not the same across all 5 days.
+The first 3 days - establish a product vision and delivery plan.
+The last 2 days - accelerate the implementation of technical requirements such as tools and define agreements on how the project will operate within the existing processes, technologies and practises of the organisation. 
 
 The workshop is designed to:
 + Assemble a group of people who will work on a project together.
@@ -15,5 +17,7 @@ The output of the workshop is:
 + A clear shot term strategy for the use of available technology and tool, operation in terms of existing organisational processes (which may include ignoring them) and allocation of resources from across the organisation. 
 
 Conditions for Success are:
++ Full stack representation. This means that 'business' or product owners, infrastructure and operations staff, developers, architects, security and compliance experts should all be present for at least the first 3 days. 
+
 
 A [Facilitation Guide](https://github.com/dromologue/ContinuousTransformation/wiki/FacilitationGuide) shows the allocation of topics and exercises over the 5 days. 
