@@ -1,6 +1,6 @@
 The Transformation Workshop is the central component in the Continuous Transformation method. 
 
-The Transformation Workshop is run over 3 days, although the attendees are not the same across all 5 days.
+The Transformation Workshop is run over 3 days, although the attendees are not the same across all days.
 
 The workshop is designed to:
 + Assemble a group of people who will work on a project together.
