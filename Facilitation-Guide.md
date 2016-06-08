@@ -19,8 +19,8 @@ If projects have not already been chosen prior to the workshop, a discussion is 
 ## Morning: Talking
 Topics from [Designing Products and Teams](https://github.com/dromologue/ContinuousTransformation/wiki/Designing-Teams-and-Products)
 ## Afternoon: Doing
-+ An initial exercise using [IOTA](https://github.com/dromologue/ContinuousTransformation/wiki/IOTAModel) to define a 3 month vision for the product. This may include a number of iterations until everyone is clear on the components of the IOTA model.
-+ [The Crucible](https://github.com/dromologue/ContinuousTransformation/wiki/CrucibleProcess). This process runs for the rest of the day.
++ An initial exercise using [IOTA](https://github.com/dromologue/ContinuousTransformation/wiki/IOTA-Model) to define a 3 month vision for the product. This may include a number of iterations until everyone is clear on the components of the IOTA model.
++ [The Crucible](https://github.com/dromologue/ContinuousTransformation/wiki/Crucible-Process). This process runs for the rest of the day.
 
 ***
 
