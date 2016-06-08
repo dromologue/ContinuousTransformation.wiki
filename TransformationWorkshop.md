@@ -12,8 +12,8 @@ The output of the workshop is:
 + 1 or more projects with a high level technical and commercial vision defined.
 + A backlog of user stories [(for Product 1 and Product 2)](https://github.com/dromologue/ContinuousTransformation/wiki/The-Two-Product-Principle) within this high level scope.
 + A sprint plan for the next 2 week sprint. 
++ A clear shot term strategy for the use of available technology and tool, operation in terms of existing organisational processes (which may include ignoring them) and allocation of resources from across the organisation. 
 
 Conditions for Success are:
 
 A [Facilitation Guide](https://github.com/dromologue/ContinuousTransformation/wiki/FacilitationGuide) shows the allocation of topics and exercises over the 5 days. 
-
