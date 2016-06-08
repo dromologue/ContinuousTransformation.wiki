@@ -6,4 +6,4 @@ The Transformation Workshop is the central component in this approach to Transfo
 2. [Tools&Models](https://github.com/dromologue/BeingContinuous/wiki/Tools&Models)
 3. [FacilitationGuide](https://github.com/dromologue/BeingContinuous/wiki/FacilitationGuide) 
 
-The content here is licensed under Creative Commons. Please read [HowToContribute](https://github.com/dromologue/BeingContinuous/wiki/HowToContribute) before making any changes. 
+The content here is licensed under Creative Commons - [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/). Please read [HowToContribute](https://github.com/dromologue/BeingContinuous/wiki/HowToContribute) before making any changes. 
