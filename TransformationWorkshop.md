@@ -1,5 +1,7 @@
 The Transformation Workshop is the central component in the Continuous Transformation method. 
 
+The Transformation Workshop is run over 5 days, although the attendees are not the same across all 5 days.
+
 The workshop is designed to:
 + Assemble a group of people who will work on a project together.
 + Facilitate a shared view of the desired outcome and the practices by which that outcome will be achieved.
@@ -8,7 +10,11 @@ The workshop is designed to:
 
 The output of the workshop is:
 + 1 or more projects with a high level technical and commercial vision defined.
-+ A backlog of user stories (for Product 1 and Product 2) within this high level scope.
++ A backlog of user stories [(for Product 1 and Product 2)](https://github.com/dromologue/ContinuousTransformation/wiki/The-Two-Product-Principle) within this high level scope.
 + A sprint plan for the next 2 week sprint. 
 
 Conditions for Success are:
+
+A Facilitation Guide shows the allocation of topics and exercises over the 5 days. 
+
+
