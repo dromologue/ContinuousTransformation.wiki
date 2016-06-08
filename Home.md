@@ -2,4 +2,4 @@ This wiki outlines the conceptual foundations and core tools of a transformation
 The Topics to be covered are described [here](https://github.com/dromologue/ContinuousTransformation/wiki/Key-Topics).
 
 
-The content here is licensed under Creative Commons - [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) Please read [HowToContribute](https://github.com/dromologue/BeingContinuous/wiki/HowToContribute) before making any changes. 
+The content here is licensed under Creative Commons - [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/) Please read [HowToContribute](https://github.com/dromologue/BeingContinuous/wiki/HowToContribute) before making any changes. 
