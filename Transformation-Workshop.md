@@ -19,4 +19,4 @@ Conditions for Optimum Success are:
 + Executive mandate to allocate resources across organisational boundaries and suspend certain processes as required.
 + Off-site location ensures attendees do not get pulled into other meetings while at the workshop. 
 
-A [Facilitation Guide](https://github.com/dromologue/ContinuousTransformation/wiki/FacilitationGuide) shows the allocation of topics and exercises over the 5 days. 
+A [Facilitation Guide](https://github.com/dromologue/ContinuousTransformation/wiki/Facilitation-Guide) shows the allocation of topics and exercises over the 5 days. 
