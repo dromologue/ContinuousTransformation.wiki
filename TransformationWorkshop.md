@@ -6,4 +6,9 @@ The workshop is designed to:
 + Create visible accountability for that outcome across the whole team and their management structures. 
 + Produce experience in the use of certain key models and tools that will be used throughout the project's lifespan.
 
+The output of the workshop is:
++ 1 or more projects with a high level technical and commercial vision defined.
++ A backlog of user stories (for Product 1 and Product 2) within this high level scope.
++ A sprint plan for the next 2 week sprint. 
 
+Conditions for Success are:
