@@ -24,12 +24,11 @@ Topics from [Designing Products and Teams](https://github.com/dromologue/Continu
 # Day 3
 
 ## Morning: Some Talking and Some Doing
-+ Topics from [Designing Teams and Products](https://github.com/dromologue/ContinuousTransformation/wiki/Designing-Teams-and-Products)
++ Topics from [Discovering What Works](https://github.com/dromologue/ContinuousTransformation/wiki/Discovering-What-Works)
 + Crucible Continued
 
 ## Afternoon: Doing
 + Crucible continued
-
 
 
 
