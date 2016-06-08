@@ -1,4 +1,6 @@
-This wiki provides the Conceptual Foundations and a FacilitationGuide for running a [TransformationWorkshop](https://github.com/dromologue/BeingContinuous/wiki/TransformationWorkshop) using the core Tools and Models - IOTAModel, ROARModel, CrucibleProcess and ELSAModel. 
+This wiki explains the Conceptual Foundations and provides a Facilitation Guide for running a [TransformationWorkshop](https://github.com/dromologue/BeingContinuous/wiki/TransformationWorkshop) using the core Tools and Models - IOTAModel, ROARModel, CrucibleProcess and ELSAModel. 
+
+The Transformation Workshop is the central component in this approach to Transformation.
 
 1. [ConceptualFoundation](https://github.com/dromologue/BeingContinuous/wiki/ConceptualFoundations)
 2. [Tools&Models](https://github.com/dromologue/BeingContinuous/wiki/Tools&Models)
