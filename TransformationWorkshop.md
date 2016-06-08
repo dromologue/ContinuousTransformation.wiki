@@ -15,6 +15,5 @@ The output of the workshop is:
 
 Conditions for Success are:
 
-A Facilitation Guide shows the allocation of topics and exercises over the 5 days. 
-
+A [Facilitation Guide](https://github.com/dromologue/ContinuousTransformation/wiki/FacilitationGuide) shows the allocation of topics and exercises over the 5 days. 
 
