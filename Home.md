@@ -2,6 +2,6 @@ This wiki provides the ConceptualFoundations and a FacilitationGuide for running
 
 1. [ConceptualFoundation](https://github.com/dromologue/BeingContinuous/wiki/ConceptualFoundations)
 2. Tools&Models
-3. FacilitationGuide 
+3. [FacilitationGuide](https://github.com/dromologue/BeingContinuous/wiki/FacilitationGuide) 
 
 The content here is licensed under Creative Commons. Please read HowToContribute before making any changes. 
