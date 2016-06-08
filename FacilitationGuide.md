@@ -21,13 +21,17 @@
 
 # Day 2/3
 
-Topics to Cover in the morning:
+## Topics to Cover in the morning:
 + The Learning Organisation
 + The Product Organisation
++ The HSM
++ The IOTA Model
 
+## Exercise:
+An initial exercise using IOTA to define a 3 month vision for the product. This may include a number of iterations until everyone is clear on the components of the IOTA model.
 
-Exercises:
-
+## Afternoon Work
+The Crucible. This process runs for the rest of the day.
 
 ***
 
