@@ -1,6 +1,7 @@
 
 ## Every Business is a Software Business
 > Customers have chosen to mediate their consumption of goods and services through software. Every business therefore needs a component of software in their strategy. 
+
 Links:
 + [The evolution of the internet](http://www.tandfonline.com/doi/full/10.1080/23738871.2016.1157619)
 + [Strategy of the Software Business](http://businessofsoftware.org/2014/12/product-strategy-saying-part-2-des-traynor-bos-usa-2014/)
@@ -26,17 +27,20 @@ Books:
 ***
 
 ## Anticipating the Future with large projects
-> xx 
+> Large, long projects anticipate outcomes and risks and plan for their mitigation, this tends to blind them to feedback or changes in the market and new unexpected risks. 
 Links:
-+ []()
++ [Project Times on Large Projects](https://www.projecttimes.com/articles/managing-complex-projects-that-are-too-large-too-long-and-too-costly.html)
 
 Books:
 + []()
 
+***
+
 ## CAB's and Emergencies
-> xx 
+> Change Approval Boards create an illusion of risk management. Nobody there has the data or detail with which to evaluate risk. Leave that to the project people themselves. When we make emergency changes, chaos seldom erupts. So why don't we do it all the time? 
+
 Links:
-+ []()
++ [Jez Humble Article](https://continuousdelivery.com/2010/11/continuous-delivery-and-itil-change-management/)
 
 Books:
 + []()
