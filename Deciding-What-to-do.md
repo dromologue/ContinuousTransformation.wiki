@@ -39,4 +39,9 @@ Links:
 ***
 
 ## The Product Organisation
->
+> Organisations are collections of products looking for investment, not entrenched interests sustaining unprofitable businesses.
+
+Links:
++ [Article by Marty Cagan on Successful Product Teams](http://www.svpg.com/product-success/)
++ 
+
