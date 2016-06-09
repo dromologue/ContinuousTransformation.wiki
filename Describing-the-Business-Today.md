@@ -7,9 +7,6 @@ Links:
 + [Strategy of the Software Business](http://businessofsoftware.org/2014/12/product-strategy-saying-part-2-des-traynor-bos-usa-2014/)
 + [The original Andreessen article](http://www.wsj.com/articles/SB10001424053111903480904576512250915629460)
 
-Books:
-
-
 ***
 
 ## Conway's Law - Silo's lead to Supervision
@@ -20,10 +17,6 @@ Links:
 + [Myths of Control Video](https://youtu.be/-e5s10374JI)
 + [Good article on Conway](http://intellyx.com/2015/06/22/devops-insights-into-conways-law/)
 
-Books:
-+ []()
-
-
 ***
 
 ## Anticipating the Future with large projects
@@ -31,9 +24,6 @@ Books:
 
 Links:
 + [Project Times on Large Projects](https://www.projecttimes.com/articles/managing-complex-projects-that-are-too-large-too-long-and-too-costly.html)
-
-Books:
-+ []()
 
 ***
 
@@ -43,8 +33,6 @@ Books:
 Links:
 + [Jez Humble Article](https://continuousdelivery.com/2010/11/continuous-delivery-and-itil-change-management/)
 
-Books:
-+ []()
 
 ***
 
@@ -55,8 +43,6 @@ Links:
 + [Article by Simon Sinovsky](https://blog.learningbyshipping.com/2013/07/30/lessons-from-org-structures/)
 + [Article about Sinovsky](http://www.innovationexcellence.com/blog/2011/01/08/dont-ship-the-org-chart/)
 
-Books:
-+ []()
 
 ***
 
@@ -67,9 +53,6 @@ Links:
 + [Theories of Value](https://www.marxists.org/reference/subject/philosophy/help/value.htm)
 + [How software value is created](https://medium.dromologue.com/model-5-5e08dc576ab2?source=featured)
 
-Books:
-+ []()
-
 ***
 
 ## The Continuous Economy
@@ -78,5 +61,3 @@ Books:
 Links:
 + [Essay](https://github.com/dromologue/ContinuousTransformation/blob/master/Core%20Essays/ContinuousEconomy.md)
 
-Books:
-+ []()
