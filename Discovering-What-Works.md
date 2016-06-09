@@ -5,5 +5,6 @@
 + [The Kantor Model](http://www.kantorinstitute.com/fullwidth.html)
 + [6 Thinking Hats](http://www.debonogroup.com/six_thinking_hats.php)
 
-+ ELSA Model
-+ Thinking about Change
+## Make every team product an EVENT
++ [ELSA Model](https://github.com/dromologue/ContinuousTransformation/blob/master/Core%20Essays/ELSAEssay.md)
+
