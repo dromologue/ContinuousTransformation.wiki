@@ -7,4 +7,5 @@ The topics are broken up into four categories, loosely modelled on the IOTA mode
 
 Each of these areas list topics that may be covered in the workshop. Some references are shown to provide background to the ideas themselves. Users are free to add additional topics to these pages and / or extend the coverage here. 
 
+You should also have a look at the [Book List](https://github.com/dromologue/ContinuousTransformation/wiki/Book-List).
 
