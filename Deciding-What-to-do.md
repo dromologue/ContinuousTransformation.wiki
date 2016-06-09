@@ -28,7 +28,13 @@ Links:
 ***
 
 ## The Learning Organisation
->
+> Learning how to learn is your only long term competitive advantage. Creating organisational structures (teams) that reflect on their ability to learn from each other and the market is critical. 
+
+Links:
++ [Peter Senge and Organisational Learning](http://infed.org/mobi/peter-senge-and-the-learning-organization/)
++ [HBR Article](https://hbr.org/2008/03/is-yours-a-learning-organization)
++ [Chris Argyris and Model 1 / Model 2](http://infed.org/mobi/chris-argyris-theories-of-action-double-loop-learning-and-organizational-learning/)
++ [HBR on Double Loop Learning](https://hbr.org/1977/09/double-loop-learning-in-organizations)
 
 ***
 
