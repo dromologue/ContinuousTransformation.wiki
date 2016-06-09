@@ -28,6 +28,7 @@ Books:
 
 ## Anticipating the Future with large projects
 > Large, long projects anticipate outcomes and risks and plan for their mitigation, this tends to blind them to feedback or changes in the market and new unexpected risks. 
+
 Links:
 + [Project Times on Large Projects](https://www.projecttimes.com/articles/managing-complex-projects-that-are-too-large-too-long-and-too-costly.html)
 
@@ -45,26 +46,36 @@ Links:
 Books:
 + []()
 
+***
+
 ## Shipping your Org Chart
-> xx 
+> When we allow our silos to determine how we implement a product (see Conway's Law) we end up shipping something that makes the internal collaboration issues we grapple with, their problem. This is, reasonably, interpreted as bad software implementation. So don't do it.
+ 
 Links:
-+ []()
++ [Article by Simon Sinovsky](https://blog.learningbyshipping.com/2013/07/30/lessons-from-org-structures/)
++ [Article about Sinovsky](http://www.innovationexcellence.com/blog/2011/01/08/dont-ship-the-org-chart/)
 
 Books:
 + []()
+
+***
 
 ## How value is created
-> xx 
+> Value is a function of the availability of choices over time. To respond to this, we need to produce options frequently. 
+
 Links:
-+ []()
++ [Theories of Value](https://www.marxists.org/reference/subject/philosophy/help/value.htm)
++ [How software value is created](https://medium.dromologue.com/model-5-5e08dc576ab2?source=featured)
 
 Books:
 + []()
 
+***
+
 ## The Continuous Economy
-> xx 
+> Every business is a NEW business... continually transforming skills, technologies and products. 
 Links:
-+ []()
++ [Essay](https://github.com/dromologue/ContinuousTransformation/blob/master/Core%20Essays/ContinuousEconomy.md)
 
 Books:
 + []()
