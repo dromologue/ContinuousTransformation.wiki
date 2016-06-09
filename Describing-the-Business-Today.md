@@ -74,6 +74,7 @@ Books:
 
 ## The Continuous Economy
 > Every business is a NEW business... continually transforming skills, technologies and products. 
+
 Links:
 + [Essay](https://github.com/dromologue/ContinuousTransformation/blob/master/Core%20Essays/ContinuousEconomy.md)
 
