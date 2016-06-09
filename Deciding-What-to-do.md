@@ -43,5 +43,6 @@ Links:
 
 Links:
 + [Article by Marty Cagan on Successful Product Teams](http://www.svpg.com/product-success/)
-+ 
+
+
 
