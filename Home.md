@@ -1,6 +1,7 @@
 If this is what you want to do...
 > Deliver software to customers really fast, in small increments. Each increment is an opportunity for reflection and action better to serve and profit your customers and improve the teams that serve them
-You're in the right place.
+
+...You're in the right place.
 
 This wiki outlines the conceptual foundations and core tools of a transformation practice and provides a [Facilitation Guide](https://github.com/dromologue/BeingContinuous/wiki/Facilitation-Guide) for running a [Transformation Workshop](https://github.com/dromologue/BeingContinuous/wiki/Transformation-Workshop) using the core Tools and Models - [IOTA Model](https://github.com/dromologue/ContinuousTransformation/wiki/IOTA-Model), [ROAR Model](https://github.com/dromologue/ContinuousTransformation/wiki/ROAR-Model), [Crucible Process](https://github.com/dromologue/ContinuousTransformation/wiki/Crucible-Process) and [ELSA Model](https://github.com/dromologue/ContinuousTransformation/wiki/ELSA-Model). 
 The Topics to be covered are described [here](https://github.com/dromologue/ContinuousTransformation/wiki/Key-Topics).
