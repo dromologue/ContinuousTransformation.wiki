@@ -19,7 +19,11 @@ Links:
 ***
 
 ## Full Stack Teams
->
+> Full stack teams ensure that everyone, from product owners to operations people execute against a shared outcome together, reducing time to collaborate, removing org boundaries and producing more stable and secure software.
+
+Links:
++ [A nice view of this](http://www.alexandercowan.com/full-stack-product-team-3-sketches/)
++ [A realistic view of the challenges](http://andyshora.com/full-stack-developers.html)
 
 ***
 
@@ -30,4 +34,3 @@ Links:
 
 ## The Product Organisation
 >
-
