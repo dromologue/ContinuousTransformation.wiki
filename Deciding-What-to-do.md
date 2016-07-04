@@ -35,6 +35,7 @@ Links:
 + [HBR Article](https://hbr.org/2008/03/is-yours-a-learning-organization)
 + [Chris Argyris and Model 1 / Model 2](http://infed.org/mobi/chris-argyris-theories-of-action-double-loop-learning-and-organizational-learning/)
 + [HBR on Double Loop Learning](https://hbr.org/1977/09/double-loop-learning-in-organizations)
++ [GBN Scenarios](http://maureen.ohara.net/WASC/GBN_scenarios_strategy_keesvdh.pdf)
 
 ***
 
@@ -43,6 +44,5 @@ Links:
 
 Links:
 + [Article by Marty Cagan on Successful Product Teams](http://www.svpg.com/product-success/)
-
 
 
