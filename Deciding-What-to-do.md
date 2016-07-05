@@ -45,3 +45,4 @@ Links:
 Links:
 + [Article by Marty Cagan on Successful Product Teams](http://www.svpg.com/product-success/)
 + [The concept of Density from Richard Normann](http://www.cs.cmu.edu/~jhm/Readings/normann%20ch2.pdf)
++ [Interesting piece on Re-Org](http://www.itskeptic.org/content/dont-reorg-devops)
