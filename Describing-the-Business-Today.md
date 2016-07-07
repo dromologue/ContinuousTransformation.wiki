@@ -61,3 +61,4 @@ Links:
 
 Links:
 + [Essay](https://github.com/dromologue/ContinuousTransformation/blob/master/Core%20Essays/ContinuousEconomy.md)
++ [Everything is a service](https://medium.com/the-connected-company/everything-is-a-service-96e668fc1fa4#.f4xk9plad)
