@@ -16,7 +16,7 @@ Links:
 + [Original Conway Article](http://www.melconway.com/Home/Committees_Paper.html)
 + [Myths of Control Video](https://youtu.be/-e5s10374JI)
 + [Good article on Conway](http://intellyx.com/2015/06/22/devops-insights-into-conways-law/)
-
++ [Don't Org Like the Borg](http://www.dromologue.com/post/147038199507/dont-org-like-the-borg)
 ***
 
 ## Anticipating the Future with large projects
@@ -60,4 +60,3 @@ Links:
 
 Links:
 + [Essay](https://github.com/dromologue/ContinuousTransformation/blob/master/Core%20Essays/ContinuousEconomy.md)
-
