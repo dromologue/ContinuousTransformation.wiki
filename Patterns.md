@@ -27,4 +27,5 @@ Also refer to Coplien's patterns [here](https://www.scruminc.com/scrum-patterns-
 ## Process Patterns 
 + MapClearBaseline
 + CatalogueBottlenecks
++ [ShiftLeft](https://github.com/dromologue/ContinuousTransformation/Patterns/ShiftLeft.md)
 
