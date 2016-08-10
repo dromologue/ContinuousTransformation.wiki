@@ -1,5 +1,5 @@
 
-![ROAR](https://github.com/dromologue/BeingContinuous/blob/master/Diagrammes/ROAR%20Model.png)
+![ROAR](https://github.com/dromologue/BeingContinuous/blob/master/Diagrams/ROAR%20Model.png)
 
 
 + 2 Minutes to decide what we are going to model this iteration.
