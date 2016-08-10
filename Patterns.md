@@ -12,7 +12,7 @@ Also refer to Coplien's patterns [here](https://www.scruminc.com/scrum-patterns-
 + [SharedContextBetweenConsultants](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/Shared%20context%20between%20Consultants.md)
 + [FirstProjectIdentifiesTheChampions](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/The%20first%20project%20identifies%20the%20dev%20and%20product%20champions.md)
 + [GatekeeperToBystander](https://github.com/dromologue/ContinuousTransformation/Patterns/GatekeeperToBystander.md)
-
++ [SelfRelianceIn6Months](https://github.com/dromologue/ContinuousTransformation/Patterns/SelfRelianceIn6Months.md)
 ## Technical Patterns
 + ConvergedPipeline
 + TestFirst
