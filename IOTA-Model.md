@@ -1,4 +1,4 @@
-![IOTA Model](https://github.com/dromologue/BeingContinuous/blob/master/Diagrammes/IOTA%20Model.png)
+![IOTA Model](https://github.com/dromologue/BeingContinuous/blob/master/Diagrams/IOTA%20Model.png)
 
 We are able to identify two tensions that frame our product development activities: 
 + A tension between what we value and what the customer values. 
