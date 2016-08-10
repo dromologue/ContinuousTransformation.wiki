@@ -1,6 +1,6 @@
 # Agile
-
+[Agile Software Development](https://en.wikipedia.org/wiki/Agile_software_development)
 # Lean
-
+[Lean Software Development](https://en.wikipedia.org/wiki/Lean_software_development)
 # Kanban
-
+[Kanban Software Development](https://en.wikipedia.org/wiki/Kanban_(development))
