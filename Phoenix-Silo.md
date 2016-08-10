@@ -1,0 +1,1 @@
+Having burned the Silo to the ground, the unintended consequence of leaving the existing organisation intact, results in the silo autonomously raising from the ashes of its former self.  
