@@ -1,0 +1,19 @@
+## A Pattern Language for Continuous Transformation (always evolving):
+By convention, pattern names are written in Camel Case Concatenated.
+
+An introduction to patterns is [here](http://www.nyu.edu/classes/jcf/CSCI-GA.2440-001_sp13/handouts/IntroductionToPatterns.pdf). 
+
+## Organisational Patterns
+
++ [FacilitateAdviceFromChampiontoSponsor](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/Facilitate%20Advice%20from%20Champion%20to%20Sponsor.md)
++ [FirstProjectSetsTheTone](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/First%20Project%20Sets%20the%20Tone.md)
++ [GuideChampionsToConverge](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/Guide%20Champions%20to%20Converge.md)
++ [NeedMoreThan1Specialist](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/Need%20more%20than%201%20specialist.md)
++ [SharedContextBetweenConsultants](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/Shared%20context%20between%20Consultants.md)
++ [FirstProjectIdentifiesTheChampions](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/The%20first%20project%20identifies%20the%20dev%20and%20product%20champions.md)
+
+
+## Technical Patterns
+
+## Procesas Patterns 
+
