@@ -22,6 +22,7 @@ Also refer to Coplien's patterns [here](https://www.scruminc.com/scrum-patterns-
 + StartWiththePackage
 + AutomateDownwards
 + NoGoldImages
++ AutomateVMCustomization
 
 ## Process Patterns 
 + MapClearBaseline
