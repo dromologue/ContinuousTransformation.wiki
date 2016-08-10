@@ -21,6 +21,7 @@ Also refer to Coplien's patterns [here](https://www.scruminc.com/scrum-patterns-
 + DeployToFakeProdFirst
 + StartWiththePackage
 + AutomateDownwards
++ NoGoldImages
 
 ## Process Patterns 
 + MapClearBaseline
