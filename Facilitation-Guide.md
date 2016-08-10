@@ -34,4 +34,6 @@ Topics from [Designing Products and Teams](https://github.com/dromologue/Continu
 + Crucible continued
 + A final presentation to executive sponsors using the IOTA model as a basis and being specific about needs that require executive support to fulfil. 
 
+----------
 
+There is also a Trello [Story Map](https://trello.com/b/yGs6RKhm)
