@@ -14,4 +14,6 @@ The TMW produces the following outputs:
 
 2. A roadmap of interim states to get to the target process in a pragmatic way, taking into account organisational and team constraints. 
 
+## Agenda
+The agenda for the workshop is [here](https://github.com/dromologue/ContinuousTransformation/wiki/TMW-Agenda).
 
