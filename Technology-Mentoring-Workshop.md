@@ -5,7 +5,7 @@ The TMW is either a follow-up to the DevOps Transformation Workshop or a worksho
 ## PreReq 
 + A [checklist](https://github.com/dromologue/ContinuousTransformation/blob/master/TechnicalWorkshop/Checklist.md) is distributed before the workshop to attendees. 
 
-Based on the results from this checklist, themes are selected from the [theme list]() for discussion in the workshop. 
+Based on the results from this checklist, themes are selected from the [theme list](https://github.com/dromologue/ContinuousTransformation/wiki/Themes) for discussion in the workshop. 
 
 ## Output 
 The TMW produces the following outputs:
