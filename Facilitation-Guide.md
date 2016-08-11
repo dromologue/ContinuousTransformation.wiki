@@ -36,4 +36,10 @@ Topics from [Designing Products and Teams](https://github.com/dromologue/Continu
 
 ----------
 
+# OPTIONAL Days 5 & 6 
+## [Technology Mentoring Workshop](https://github.com/dromologue/ContinuousTransformation/wiki/Technology-Mentoring-Workshop)
+The TMW provides a deep dive review of core technology techniques and behaviours that are required to enable high velocity software development.
+
+----------
+
 There is also a Trello [Story Map](https://trello.com/b/yGs6RKhm)
