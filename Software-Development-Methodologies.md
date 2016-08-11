@@ -1,4 +1,5 @@
 # Agile
+[The Agile Manifesto](http://www.agilemanifesto.org/)
 [Agile Software Development](https://en.wikipedia.org/wiki/Agile_software_development)
 # Lean
 [Lean Software Development](https://en.wikipedia.org/wiki/Lean_software_development)
