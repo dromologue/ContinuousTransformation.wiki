@@ -10,7 +10,7 @@ The basic idea in this approach is the use of a workshop to create a full stack 
 
 Case Studies are [here](https://github.com/dromologue/ContinuousTransformation/wiki/Case-Studies).
 
-Patterns are [here](https://github.com/dromologue/ContinuousTransformation/wiki/Patterns).
+Patterns (continuously under development) are [here](https://github.com/dromologue/ContinuousTransformation/wiki/Patterns).
 
 In general, any content of significance should be uploaded to the repo and linked to here, rather than the content created independently on the wiki. 
 
