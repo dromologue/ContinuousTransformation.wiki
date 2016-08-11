@@ -17,3 +17,5 @@ A selection from the following key themes are discussed in detail in the Technol
 * Version Control -- Naming, and always committing to master. 
 * Enterprise Architecture -- What do they do in this world?
 * Holy Sh*t Moments -- for you, your customers and your team.
+
+These themes are discussed in detail in the [Technology Mentoring Workshop](https://github.com/dromologue/ContinuousTransformation/wiki/Technology-Mentoring-Workshop).
