@@ -10,6 +10,7 @@
 
 # Day 2
 Throughout Day 2 we will be using the as-is process as a reference and producing a target process for implementation. 
+Also... throughout the process we will be collecting and cataloguing backlog items for the team to work on after the workshop to implement the new processes.
 + Review Theme 2
 + Review Theme 3
 + Review Theme n...
