@@ -1,1 +1,1 @@
-![target process](https://github.com/dromologue/ContinuousTransformation/blob/master/Diagrams/Development%20process.svg)
+![target process](https://github.com/dromologue/ContinuousTransformation/Diagrams/Development%20process.svg)
