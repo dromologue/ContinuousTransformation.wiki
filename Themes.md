@@ -1,27 +1,26 @@
 A selection from the following key themes are discussed in detail in the Technology Mentoring Workshop, using concrete examples from the enterprise in question:
 
-* delivering features to customers
-* trust in the process
-* DevOps team
-* Phoenix silo
-* delivering changes to customers
-* learning from customer feedback
-* incremental changes
+* Delivering Features to Customers
+* Trust in the Process
+* DevOps Team
+* Phoenix Silo
+* Delivering Changes to Customers
+* Learning From customer feedback
+* Incremental Changes
 * AGILE
-* automated build
-* unit testing
-* functional testing
-* automated deployment
-* firewall rules
-* trust in the delivery process
+* Automated Build
+* Unit Testing
+* Functional Testing
+* Automated deployment
+* Firewall rules
 * BDD
-* demonstrate the results
-* trust in the delivery process
-* fragility
-* trust in the delivery process
-* Continuous delivery
-* DevOps team
-* executive support
-* infrastructure runway
-* rigid process
-* version control
+* Demonstrate Results
+* Trust in the Delivery Process
+* Fragility
+* Continuous Delivery
+* DevOps Team
+* Executive Support
+* Infrastructure Runway
+* Rigid Process
+* Version Control
+* Enterprise Architecture
