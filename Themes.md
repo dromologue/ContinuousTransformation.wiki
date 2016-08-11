@@ -1,26 +1,19 @@
 A selection from the following key themes are discussed in detail in the Technology Mentoring Workshop, using concrete examples from the enterprise in question:
 
-* Delivering Features to Customers
-* Trust in the Process
-* DevOps Team
-* Phoenix Silo
-* Delivering Changes to Customers
-* Learning From customer feedback
-* Incremental Changes
-* AGILE
-* Automated Build
-* Unit Testing
-* Functional Testing
-* Automated deployment
-* Firewall rules
-* BDD
-* Demonstrate Results
-* Trust in the Delivery Process
-* Fragility
-* Continuous Delivery
-* DevOps Team
-* Executive Support
-* Infrastructure Runway
-* Rigid Process
-* Version Control
-* Enterprise Architecture
+* Delivering Features to Customers -- is the whole reason we are here.
+* Trust in the Process -- how to build it and why it matters.
+* DevOps Team -- What are the implications of a centralised DevOps team?
+* Phoenix Silo -- How to make sure that your silos don't re-emerge?
+* Learning From customer feedback -- How to create fast feedback through building signals in your code.
+* Incremental Changes -- How to factor user stories into increments.
+* AGILE / Lean / DevOps -- How they are related.
+* Unit Testing & Functional Testing -- How they are different and who does them.
+* Automated build & deployment -- How this is crucial to velocity. 
+* Firewall rules -- why you need to anticipate this complexity early.
+* BDD -- Behaviour driven design and its use in testing.
+* Continuous Delivery -- How continuous delivery and continuous integration are different. 
+* Executive Support -- Executive support and how to get it. 
+* Infrastructure Runway -- basic growth planning for tools and infrastructure. Just Enough Capacity.
+* Version Control -- Naming, and always committing to master. 
+* Enterprise Architecture -- What do they do in this world?
+* Holy Sh*t Moments -- for you, your customers and your team.
