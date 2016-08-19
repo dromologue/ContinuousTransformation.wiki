@@ -3,7 +3,7 @@ A selection from the following key themes are discussed in detail in the Technol
 * [Delivering Features to Customers](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Delivering features to customers.md) -- is the whole reason we are here.
 * Trust in the Process -- how to build it and why it matters.
 * DevOps Team -- What are the implications of a centralised DevOps team?
-* Phoenix Silo -- How to make sure that your silos don't re-emerge?
+* [Phoenix Silo](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Phoenix%20Silos.md) -- How to make sure that your silos don't re-emerge?
 * Learning From customer feedback -- How to create fast feedback through building signals in your code.
 * Incremental Changes -- How to factor user stories into increments.
 * AGILE / Lean / DevOps -- How they are related.
