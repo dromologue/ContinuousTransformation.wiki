@@ -7,7 +7,7 @@ A selection from the following key themes are discussed in detail in the Technol
 * [Learning From customer feedback](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Learning%20from%20customer%20feedback.md) -- How to create fast feedback through building signals in your code.
 * [Incremental Changes](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Incremental%20Changes.md) -- How to factor user stories into increments.
 * AGILE / Lean / DevOps -- How they are related.
-* Unit Testing & Functional Testing -- How they are different and who does them.
+* [Unit Testing & Functional Testing](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/The%20different%20kinds%20of%20testing.md) -- How they are different and who does them.
 * Automated build & deployment -- How this is crucial to velocity. 
 * Firewall rules -- why you need to anticipate this complexity early.
 * BDD -- Behaviour driven design and its use in testing.
