@@ -1,6 +1,6 @@
 A selection from the following key themes are discussed in detail in the Technology Mentoring Workshop, using concrete examples from the enterprise in question:
 
-* Delivering Features to Customers -- is the whole reason we are here.
+* [Delivering Features to Customers](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Delivering features to customers.md) -- is the whole reason we are here.
 * Trust in the Process -- how to build it and why it matters.
 * DevOps Team -- What are the implications of a centralised DevOps team?
 * Phoenix Silo -- How to make sure that your silos don't re-emerge?
