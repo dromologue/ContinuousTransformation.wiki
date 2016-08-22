@@ -2,6 +2,7 @@
 # Technology Mentoring Workshop Agenda
 
 # Day 1
++ We talk about [where our work comes from](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Where our work comes from.md).
 + We tell a story...like [this](https://github.com/dromologue/ContinuousTransformation/blob/master/CaseStudies/A%20false%20Start.md) one.
 + We review the [checklist](https://github.com/dromologue/ContinuousTransformation/blob/master/TechnicalWorkshop/Checklist.md).
 + We discuss the [themes](https://github.com/dromologue/ContinuousTransformation/wiki/Themes) that are relevant to you.
