@@ -11,7 +11,7 @@ A selection from the following key themes are discussed in detail in the Technol
 * Automated build & deployment -- How this is crucial to velocity. 
 * Firewall rules -- why you need to anticipate this complexity early.
 * [BDD](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/BehaviourDrivenDesign.md) -- Behaviour driven design and its use in testing.
-* Continuous Delivery -- How continuous delivery and continuous integration are different. 
+* [Continuous Delivery](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Continuous Delivery.md) -- How continuous delivery and continuous integration are different. 
 * Executive Support -- Executive support and how to get it. 
 * Infrastructure Runway -- basic growth planning for tools and infrastructure. Just Enough Capacity.
 * [Version Control](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Version Control.md) -- Naming, and always committing to master. 
