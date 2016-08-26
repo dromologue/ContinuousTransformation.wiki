@@ -14,7 +14,7 @@ A selection from the following key themes are discussed in detail in the Technol
 * Continuous Delivery -- How continuous delivery and continuous integration are different. 
 * Executive Support -- Executive support and how to get it. 
 * Infrastructure Runway -- basic growth planning for tools and infrastructure. Just Enough Capacity.
-* Version Control -- Naming, and always committing to master. 
+* [Version Control](https://github.com/dromologue/ContinuousTransformation/blob/master/themes/Version Control.md) -- Naming, and always committing to master. 
 * [Enterprise Architecture](https://github.com/dromologue/ContinuousTransformation/blob/master/Core Essays/Changing_Role_of_the_EA.md) -- What do they do in this world?
 * Holy Sh*t Moments -- for you, your customers and your team.
 
