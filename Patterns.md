@@ -10,7 +10,7 @@ Also refer to Coplien's patterns [here](https://www.scruminc.com/scrum-patterns-
 + [GuideChampionsToConverge](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/Guide%20Champions%20to%20Converge.md)
 + [NeedMoreThan1Specialist](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/Need%20more%20than%201%20specialist.md)
 + [SharedContextBetweenConsultants](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/Shared%20context%20between%20Consultants.md)
-+ [FirstProjectIdentifiesTheChampions](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/The%20first%20project%20identifies%20the%20dev%20and%20product%20champions.md)
++ [TheFirstProjectIdentifiesTheChampions](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/The%20first%20project%20identifies%20the%20dev%20and%20product%20champions.md)
 + [GatekeeperToBystander](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/GatekeeperToBystander.md)
 + [SelfRelianceIn6Months](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/SelfRelianceIn6Months.md)
 
@@ -24,9 +24,17 @@ Also refer to Coplien's patterns [here](https://www.scruminc.com/scrum-patterns-
 + AutomateDownwards
 + NoGoldImages
 + AutomateVMCustomization
++ [UnknownUnkowns](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/UnknownUnkowns.md)
 
 ## Process Patterns 
 + MapClearBaseline
 + CatalogueBottlenecks
 + [ShiftLeft](https://github.com/dromologue/ContinuousTransformation/Patterns/ShiftLeft.md)
-
++ [BusinessUsersManualTestsReplicatedIntoAutomatedFunctionalTests](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/BusinessUsersManualTestsReplicatedIntoAutomatedFunctionalTests.md)
++ [CustomiseTheCompanyNotTheSoftware](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/CustomiseTheCompanyNotTheSoftware.md)
++ [DemonstrateToStakeholders](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/DemonstrateToStakeholders.md)
++ [DontCountHorses](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/DontCountHorses.md)
++ [FirctionlessProvisioning](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/FirctionlessProvisioning.md)
++ [LetDoersDo](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/LetDoersDo.md)
++ [MentorNotMonitor](https://github.com/dromologue/ContinuousTransformation/blob/master/Patterns/MentorNotMonitor.md)
++ []()
