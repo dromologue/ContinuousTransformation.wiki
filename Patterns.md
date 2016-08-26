@@ -19,7 +19,7 @@ Also refer to Coplien's patterns [here](https://www.scruminc.com/scrum-patterns-
 + TestFirst
 + DontConfigureFullStackFirst
 + LeanBeforeAutomate
-+ DeployToFakeProdFirst
++ DeployToInternalProdFirst
 + StartWiththePackage
 + AutomateDownwards
 + NoGoldImages
